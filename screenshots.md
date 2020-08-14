@@ -2,7 +2,7 @@
 
 Commit SHA: 7bc2acdee68ef24bd5447ba3101cad5bd3e86ec5
 
-## Console Output
+## Console Output (Opening a window)
 ```
 Elsanussis-MacBook-Pro:phonetics-modeling-python elsanussi$ python3 main.py
 Please read README.md file for instructions on how to use.
@@ -23,3 +23,6 @@ What do you want to accomplish?
 
 The user selected: 7
 ```
+
+## Screenshot
+[[/img/Phonetics-modeling-python-window-screenshot1-7bc2acdee68ef24bd5447ba3101cad5bd3e86ec5.png|A window with buttons, a textbox, and a label for results]]
